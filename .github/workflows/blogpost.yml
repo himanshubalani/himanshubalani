@@ -1,23 +1,26 @@
 name: "📚 Blog Updater"
 
 on:
-  workflow_dispatch:
   schedule:
-    - cron: '0 0 * * MON' # Runs Every Monday
+    # Runs every 6 hours
+    - cron: '0 */6 * * *'
+  # Allows you to run the workflow manually from the Actions tab
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
-  update_blogs:
-    name: "Update Blogs"
+  update-readme-with-blog:
+    name: Update README with latest blog posts
     runs-on: ubuntu-latest
     steps:
-      - name: "📥  Fetching Repository Contents"
-        uses: actions/checkout@main
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: "📚  Hashnode Updater"
-        uses: 'Sachin-chaurasiya/hashnode-blog-action@main'
+      - name: Fetch Hashnode posts
+        uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          HASHNODE_PUBLICATION_NAME: 'blog.himanshubalani.com'
-          POST_COUNT: 3
-          FORMAT: 'table'
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # custom domain + /rss.xml
+          feed_list: "https://blog.himanshubalani.com/rss.xml"
+          max_post_count: 5
