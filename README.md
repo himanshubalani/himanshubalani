@@ -43,6 +43,11 @@
 
 ## Recent Blogs 👇
 <!-- BLOG-POST-LIST:START -->
+- [Anatomy of an Agent](https://blog.himanshubalani.com/anatomy-of-an-agent)
+- [Where RAG Fails: Understanding the Limitations of Retrieval-Augmented Generation](https://blog.himanshubalani.com/where-rag-fails)
+- [Prompting 101: How Prompts Shape LLM Output + Safety Tips](https://blog.himanshubalani.com/prompting-101-guide)
+- [How to Show Live YouTube Music Data on your Website](https://blog.himanshubalani.com/live-youtube-music-website)
+- [How Does ChatGPT Think? Large Language Models Explained](https://blog.himanshubalani.com/how-llms-think-and-answer)
 <!-- BLOG-POST-LIST:END -->
 
 
