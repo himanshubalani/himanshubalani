@@ -16,7 +16,7 @@ jobs:
       - name: "📚  Hashnode Updater"
         uses: 'Sachin-chaurasiya/hashnode-blog-action@main'
         with:
-          HASHNODE_PUBLICATION_NAME: 'himanshubalani.hashnode.dev'
+          HASHNODE_PUBLICATION_NAME: 'blog.himanshubalani.com'
           POST_COUNT: 3
           FORMAT: 'table'
         env:
