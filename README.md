@@ -11,6 +11,7 @@
 - 😄 Pronouns: He/Him
 
 2026 Projects so far -
+ - [GitWiki](gitwiki.askclerio.dev) - Ask anything to a code repository
  - [ClerioGPT](https://gpt.askclerio.dev) - A ChatGPT clone
  - [Clerio Code](https://github.com/himanshubalani/cleriocode) - An end-to-end code shipping pipeline.(Un-published for now, fronetend present but there will be bugs)
  - [Ask Clerio](https://askclerio.dev) - A email + calendar client that integrates AI and helps you manage your inbox and your day.
@@ -36,10 +37,7 @@
   <img title="Android Studio" height="40px" src="https://img.icons8.com/color/48/000000/android-studio--v3.png"/>
   
 
-  </br>
-
-
-<br>
+  
 
 ## Recent Blogs 👇
 <!-- BLOG-POST-LIST:START -->
@@ -51,7 +49,7 @@
 <!-- BLOG-POST-LIST:END -->
 
 
-[![Himanshu's GitHub stats](https://github-readme-stats.vercel.app/api?username=himanshubalani&show_icons=true&theme=outrun)](https://github.com/anuraghazra/github-readme-stats)
+[![Himanshu's GitHub stats](https://github-stats-extended.vercel.app/api?username=himanshubalani&show_icons=true&theme=outrun)](https://github.com/anuraghazra/github-readme-stats)
      
 [![Image of https://github.com/himanshubalani/profile-view-counter](https://github.com/himanshubalani/profile-view-counter/blob/master/svg/profile/badge.svg)](https://github.com/himanshubalani/profile-view-counter)
 <br>
