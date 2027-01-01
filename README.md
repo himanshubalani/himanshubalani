@@ -12,7 +12,8 @@
 
 2026 Projects so far -
  - [GitWiki](https://gitwiki.askclerio.dev) - Ask anything to a code repository
- - [ClerioGPT](https://gpt.askclerio.dev) - A ChatGPT clone
+ - [ClerioGPT](https://gpt.askclerio.dev) - A ChatGPT style AI chatbot with web search.
+ - [Clerio Notebook](https://github.com/himanshubalani/clerio_notebook): AI research workspace with deep-linked source citations and web search
  - [Clerio Code](https://github.com/himanshubalani/cleriocode) - An end-to-end code shipping pipeline.(Un-published for now, fronetend present but there will be bugs)
  - [Ask Clerio](https://askclerio.dev) - A email + calendar client that integrates AI and helps you manage your inbox and your day.
  - [Persona AI](https://persona.askclerio.dev) - Imitations of real people but is actually AI!
